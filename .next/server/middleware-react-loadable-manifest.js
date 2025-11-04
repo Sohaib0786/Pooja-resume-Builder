@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST="{\"components/preview/Preview.jsx -> react-beautiful-dnd\":{\"id\":\"components/preview/Preview.jsx -> react-beautiful-dnd\",\"files\":[]},\"pages/builder.jsx -> ../components/utility/WinPrint\":{\"id\":\"pages/builder.jsx -> ../components/utility/WinPrint\",\"files\":[\"static/chunks/components_utility_WinPrint_js.js\"]}}"
